@@ -1,0 +1,20 @@
+# Hébergement Render, relié à GitHub (même principe que Coeur a Coeur)
+services:
+  - type: web
+    name: hk-business
+    runtime: static
+    staticPublishPath: ./site
+    buildCommand: ""
+    headers:
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /img/*
+        name: Cache-Control
+        value: public, max-age=604800, stale-while-revalidate=2592000

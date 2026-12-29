@@ -1,0 +1,15 @@
+{
+  "name": "hk-business-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine immersif de HK Business",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serveur.mjs",
+    "verifier": "node scripts/verifier.mjs",
+    "domaine": "node scripts/domaine.mjs",
+    "apercu": "npx vercel@latest deploy",
+    "en-ligne": "node scripts/verifier.mjs && npx vercel@latest deploy --prod"
+  }
+}
