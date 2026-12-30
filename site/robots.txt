@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://hk-business.onrender.com/sitemap.xml

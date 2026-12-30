@@ -26,13 +26,17 @@ Les 7 photos sont celles de HK Business, créées avec ChatGPT (vérifié dans l
 Le code est dans le dépôt GitHub public https://github.com/LUX12204/hk-business, et Render fait tourner le site gratuitement. Le fichier `render.yaml` est prêt.
 
 1. Après une modification, enregistrez-la avec git, puis envoyez-la depuis ce dossier : `git push`
-2. La première fois, dans Render : `New`, puis `Blueprint`, puis choisissez `hk-business`.
+2. Render met alors le site à jour tout seul, en une ou deux minutes.
+
+Le site est en ligne depuis le 30 décembre 2026 : https://hk-business.onrender.com
+
+Il a été créé avec `New`, puis `Static Site` (Publish Directory : `site`), car Render a refusé le `Blueprint`. Les réglages de `render.yaml` ne sont donc pas appliqués automatiquement : les en-têtes de sécurité se recopient à la main dans Render, `Settings`, puis `Headers`.
 
 GitHub Pages n'est pas conseillé : il interdit d'héberger une activité commerciale.
 
 ## Mettre en ligne sur Vercel (autre possibilité)
 
-Rien n'est encore en ligne. L'offre gratuite de Vercel (Hobby) est réservée à un usage non commercial : pour l'entreprise, prenez l'offre Pro.
+L'offre gratuite de Vercel (Hobby) est réservée à un usage non commercial : pour l'entreprise, prenez l'offre Pro.
 
 Ouvrez un terminal dans ce dossier, puis une commande à la fois :
 
